@@ -1,7 +1,6 @@
 #include <stdio.h>
 
-int main(){
-
+int main() {
     int input, hasil_hari, hasil_jam, hasil_menit, hasil_detik;
     scanf("%d", &input);
 
@@ -10,9 +9,9 @@ int main(){
     hasil_menit = (input % 3600) / 60;
     hasil_detik = input % 60;
 
-    if(hasil_hari > 0){
-        printf("%d hari %02d:%02d:%02d", hasil_hari,hasil_jam, hasil_menit,hasil_detik);
-    }else{
+    if (hasil_hari > 0) {
+        printf("%d hari %02d:%02d:%02d", hasil_hari, hasil_jam, hasil_menit, hasil_detik);
+    } else {
         printf("%02d:%02d:%02d", hasil_jam, hasil_menit, hasil_detik);
     }
 
